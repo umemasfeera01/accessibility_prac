@@ -20,9 +20,6 @@
     "rule": "color-contrast",
     "targets": [
       [
-        ".carbon-via"
-      ],
-      [
         ".space-y-3.p-5.md\\:p-6:nth-child(1) > .text-base.text-foreground.font-medium"
       ],
       [
@@ -73,41 +70,21 @@
     ]
   },
   {
+    "rule": "frame-title",
+    "targets": [
+      [
+        "iframe[title=\"polished-butterfly-j17lt\"]",
+        "#sandbox-preview",
+        "#frame"
+      ]
+    ]
+  },
+  {
     "rule": "image-alt",
     "targets": [
       [
         "iframe[title=\"polished-butterfly-j17lt\"]",
         "img"
-      ],
-      [
-        "iframe[title=\"polished-butterfly-j17lt\"]",
-        "#sandbox-preview",
-        "div:nth-child(1) > img"
-      ],
-      [
-        "iframe[title=\"polished-butterfly-j17lt\"]",
-        "#sandbox-preview",
-        "div:nth-child(2) > img"
-      ],
-      [
-        "iframe[title=\"polished-butterfly-j17lt\"]",
-        "#sandbox-preview",
-        "div:nth-child(3) > img"
-      ],
-      [
-        "iframe[title=\"polished-butterfly-j17lt\"]",
-        "#sandbox-preview",
-        "div:nth-child(4) > img"
-      ],
-      [
-        "iframe[title=\"polished-butterfly-j17lt\"]",
-        "#sandbox-preview",
-        "div:nth-child(5) > img"
-      ],
-      [
-        "iframe[title=\"polished-butterfly-j17lt\"]",
-        "#sandbox-preview",
-        "div:nth-child(6) > img"
       ]
     ]
   },
