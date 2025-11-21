@@ -1,0 +1,144 @@
+[
+  {
+    "rule": "button-name",
+    "targets": [
+      [
+        "iframe[title=\"polished-butterfly-j17lt\"]",
+        ".elements__MenuInTabs-sc-17vifkg-2"
+      ],
+      [
+        "iframe[title=\"polished-butterfly-j17lt\"]",
+        ".sc-gGLyOc.idlMyc.hdLtDi:nth-child(3)"
+      ],
+      [
+        "iframe[title=\"polished-butterfly-j17lt\"]",
+        ".sc-gGLyOc.idlMyc.hdLtDi:nth-child(4)"
+      ]
+    ]
+  },
+  {
+    "rule": "color-contrast",
+    "targets": [
+      [
+        ".space-y-3.p-5.md\\:p-6:nth-child(1) > .text-base.text-foreground.font-medium"
+      ],
+      [
+        ".space-y-3.p-5.md\\:p-6:nth-child(2) > .text-base.text-foreground.font-medium"
+      ],
+      [
+        ".space-y-3.p-5.md\\:p-6:nth-child(3) > .text-base.text-foreground.font-medium"
+      ],
+      [
+        ".p-12 > .max-w-3xl.mb-8.text-lg"
+      ],
+      [
+        ".mt-12 > .mb-8.text-muted"
+      ],
+      [
+        ".p-8.glass.rounded-2xl:nth-child(1) > .mb-4.text-lg.font-semibold"
+      ],
+      [
+        ".p-8.glass.rounded-2xl:nth-child(1) > .mb-6.text-muted.text-sm"
+      ],
+      [
+        ".p-8.glass.rounded-2xl:nth-child(2) > .mb-4.text-lg.font-semibold"
+      ],
+      [
+        ".p-8.glass.rounded-2xl:nth-child(2) > .mb-6.text-muted.text-sm"
+      ],
+      [
+        ".mt-12 > .mt-6.text-muted.text-sm"
+      ],
+      [
+        "iframe[title=\"polished-butterfly-j17lt\"]",
+        "div:nth-child(1) > .elements__Tab-sc-1aa36gb-0.hqHRZv > div:nth-child(1)"
+      ],
+      [
+        "iframe[title=\"polished-butterfly-j17lt\"]",
+        "div:nth-child(2) > .elements__Tab-sc-1aa36gb-0.hqHRZv > div:nth-child(1)"
+      ],
+      [
+        "iframe[title=\"polished-butterfly-j17lt\"]",
+        "div:nth-child(3) > .elements__Tab-sc-1aa36gb-0.hqHRZv > div:nth-child(1)"
+      ],
+      [
+        ".rate-limit-cta"
+      ],
+      [
+        ".bg-brand-500"
+      ]
+    ]
+  },
+  {
+    "rule": "image-alt",
+    "targets": [
+      [
+        "iframe[title=\"polished-butterfly-j17lt\"]",
+        "img"
+      ],
+      [
+        "iframe[title=\"polished-butterfly-j17lt\"]",
+        "#sandbox-preview",
+        "div:nth-child(1) > img"
+      ],
+      [
+        "iframe[title=\"polished-butterfly-j17lt\"]",
+        "#sandbox-preview",
+        "div:nth-child(2) > img"
+      ],
+      [
+        "iframe[title=\"polished-butterfly-j17lt\"]",
+        "#sandbox-preview",
+        "div:nth-child(3) > img"
+      ],
+      [
+        "iframe[title=\"polished-butterfly-j17lt\"]",
+        "#sandbox-preview",
+        "div:nth-child(4) > img"
+      ],
+      [
+        "iframe[title=\"polished-butterfly-j17lt\"]",
+        "#sandbox-preview",
+        "div:nth-child(5) > img"
+      ],
+      [
+        "iframe[title=\"polished-butterfly-j17lt\"]",
+        "#sandbox-preview",
+        "div:nth-child(6) > img"
+      ]
+    ]
+  },
+  {
+    "rule": "label",
+    "targets": [
+      [
+        "#billing-toggle"
+      ]
+    ]
+  },
+  {
+    "rule": "link-name",
+    "targets": [
+      [
+        "a[href=\"/\"]"
+      ]
+    ]
+  },
+  {
+    "rule": "meta-viewport",
+    "targets": [
+      [
+        "head > meta[name=\"viewport\"]"
+      ]
+    ]
+  },
+  {
+    "rule": "select-name",
+    "targets": [
+      [
+        "iframe[title=\"polished-butterfly-j17lt\"]",
+        "select"
+      ]
+    ]
+  }
+]
